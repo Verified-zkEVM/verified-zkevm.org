@@ -569,6 +569,14 @@ deriving Repr
 def resources : Array ResourceItem := #[
   {
     kind := .talk
+    dateLabel := "2026-12-14"
+    sourceLabel := "zkSecurity"
+    title := "Yoichi Hirai - evm.fast update"
+    url := "https://www.youtube.com/watch?v=7_iDZhh4haQ"
+    trackTags := [.evm]
+  },
+  {
+    kind := .talk
     dateLabel := "September 2026"
     title := "Devon Tuma - Verifying SP1 constraints with clean"
     url := "https://youtu.be/O6zTEc7Y_yc"
@@ -853,6 +861,14 @@ def resources : Array ResourceItem := #[
     dateLabel := "March 2025"
     title := "Q1 2025: EVM Track update"
     url := "https://youtu.be/op9LYW9083w?si=IQKjEMRxjA0ktFMK"
+    trackTags := [.evm]
+  },
+  {
+    kind := .article
+    dateLabel := "November 2026"
+    sourceLabel := "Yukon"
+    title := "evm.fast competition"
+    url := "https://evm.fast"
     trackTags := [.evm]
   },
   {
