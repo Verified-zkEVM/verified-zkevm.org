@@ -569,6 +569,14 @@ deriving Repr
 def resources : Array ResourceItem := #[
   {
     kind := .talk
+    dateLabel := "2026-12-14"
+    sourceLabel := "zkSecurity"
+    title := "Yoichi Hirai - evm.fast update"
+    url := "https://www.youtube.com/watch?v=7_iDZhh4haQ"
+    trackTags := [.evm]
+  },
+  {
+    kind := .talk
     dateLabel := "September 2026"
     title := "Devon Tuma - Verifying SP1 constraints with clean"
     url := "https://youtu.be/O6zTEc7Y_yc"
